@@ -20,7 +20,10 @@
 * Fix situations where an album did not show up after move
 * Fix a compatibility issue with iOS 10 — deprecated code
 ## Version 2.0.1 — June 26, 2015
-Bug fixes and improvements
+New settings:
+* Option to resize images upon upload + Image quality is from a range of 50 - 98%
+* Ability to set a default image preview size
+* Bug fixes
 ## Version 2.0 — April 24, 2015
 New native application featuring:
 * Ability to manage albums
