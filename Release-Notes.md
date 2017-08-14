@@ -1,4 +1,4 @@
-## version 2.1
+## Version 2.1
 * Community extension compatibility
 * Danish, French, Polish translations
 * Bug fixes
