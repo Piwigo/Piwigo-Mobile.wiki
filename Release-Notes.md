@@ -1,3 +1,7 @@
+## version 2.1
+* Community extension compatibility
+* Danish, French, Polish translations
+* Bug fixes
 ## Version 2.0.4
 * iPad — Fix fuzzy thumbnails and the impossibility to edit photos on iPad
 * Videos — Fix upload and download issues (VideoJS extension required on server)
