@@ -22,9 +22,9 @@
 ## Version 2.0.1 — June 26, 2015
 Bug fixes and improvements
 ## Version 2.0 — April 24, 2015
-*New native application featuring:
-** Ability to manage albums
-** View your images
-** Bulk image upload
-** Video upload and playback (VideoJS plugin must be installed)
+New native application featuring:
+* Ability to manage albums
+* View your images
+* Bulk image upload
+* Video upload and playback (VideoJS plugin must be installed)
 ## Version 1.0 — October 17, 2011
