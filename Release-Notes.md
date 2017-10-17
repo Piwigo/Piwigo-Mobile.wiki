@@ -1,8 +1,22 @@
-## Version 2.1
+## Version 2.1.3
+* Add basic access authentication
+* Allow cancelling auto-connection
+* Improve interface and upload management
+* Improve translations and iOS 11 compatibility
+* Fix bug encountered with \"Not uploaded\" filter
+* Code modernisation
+## Version 2.1.2 — September 7, 2017
+* Fix refused login with Community plugin versions <2.9
+* Improve translations
+* Maintenance work
+## Version 2.1.1 — August 20, 2017
+* Fix bug encountered with non-valid SSL certificates
+* Improve Danish translation
+## Version 2.1 — August 14, 2017
 * Community extension compatibility
 * Danish, French, Polish translations
 * Bug fixes
-## Version 2.0.4
+## Version 2.0.4 — July 28, 2017
 * iPad — Fix fuzzy thumbnails and the impossibility to edit photos on iPad
 * Videos — Fix upload and download issues (VideoJS extension required on server)
 * Settings — Add options to remove titles & change thumbnails resolution
