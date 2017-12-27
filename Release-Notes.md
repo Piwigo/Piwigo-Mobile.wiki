@@ -1,4 +1,18 @@
-## Version 2.1.3
+## Version 2.1.5 — December 21, 2017
+* Add possibility to cancel uploads
+* Add option for deleting images after upload
+* Add compatibility with Optimize Storage (iCloud)
+* Preserve image format after resize whenever possible
+* Danish and Indonesian translations
+* Fix metadata partly lost upon download
+* Fix PNG format replaced with JPEG before upload
+* Fix issues encountered with iOS 11 and iPhone X
+* Fix minor bugs
+* Code modernisation
+## Version 2.1.4 — October 31, 2017
+* Swedish translation
+* Bug fixes
+## Version 2.1.3 — October 19, 2017
 * Add basic access authentication
 * Allow cancelling auto-connection
 * Improve interface and upload management
