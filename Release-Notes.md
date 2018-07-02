@@ -1,3 +1,16 @@
+## Version 2.1.9 — May 14, 2018
+* Bug fixes
+## Version 2.1.8 — April 29, 2018
+* Adds ability to change the size of thumbnails
+* HTTPS becomes the default protocol
+* Japanese translation
+* Minor bug fixes and improvement of the interface
+## Version 2.1.7 — February 3, 2018
+* Fix video upload issues on some servers
+## Version 2.1.6 — January 7, 2018
+* Arabic translation
+* Improved HTTP basic access authentication management
+* Minor bug fixes and improvement of the interface
 ## Version 2.1.5 — December 21, 2017
 * Add possibility to cancel uploads
 * Add option for deleting images after upload
