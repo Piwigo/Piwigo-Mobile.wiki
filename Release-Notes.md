@@ -1,3 +1,9 @@
+## Version 2.2
+* Sub-album creations from any album
+* Improved management with Default Album
+* Improved albums presentation on iPad (and iPhone)
+* Detection of Photo Library changes
+* Minor bug fixes and improvement of the interface
 ## Version 2.1.9 — May 14, 2018
 * Bug fixes
 ## Version 2.1.8 — April 29, 2018
