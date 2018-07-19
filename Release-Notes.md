@@ -1,4 +1,4 @@
-## Version 2.2
+## Version 2.2 — July 12, 2018
 * Sub-album creations from any album
 * Improved management with Default Album
 * Improved albums presentation on iPad (and iPhone)
