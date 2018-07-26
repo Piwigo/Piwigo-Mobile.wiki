@@ -6,4 +6,4 @@ iOS devices record H.264 movies in files with .MOV extension. The iOS app upload
 
 [Video playing](https://lelievre-berna.net/Eddy/_data/i/upload/2018/07/26/20180726225730-be4e984b-xx.png)
 
-[https://lelievre-berna.net/Eddy/_data/i/upload/2018/07/26/20180726225730-be4e984b-xx.png](test)
+[test](https://lelievre-berna.net/Eddy/_data/i/upload/2018/07/26/20180726225730-be4e984b-xx.png)
