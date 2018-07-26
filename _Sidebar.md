@@ -1,4 +1,4 @@
-# [Introduction](https://github.com/Piwigo/Piwigo-Mobile/wiki/Piwigo-Mobile-for-iOS)
+# [Home](https://github.com/Piwigo/Piwigo-Mobile/wiki)
 # How To
 * [Delete/move/rename albums](https://github.com/Piwigo/Piwigo-Mobile/wiki/Delete,-Move,-Rename-Albums)
 * [Upload/download videos](https://github.com/Piwigo/Piwigo-Mobile/wiki/Upload-and-download-videos)
