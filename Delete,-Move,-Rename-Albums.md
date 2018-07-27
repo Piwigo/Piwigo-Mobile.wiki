@@ -1,4 +1,4 @@
-Users having admin and webmaster rights can delete, move and rename albums by swiping an album thumbnail to the left as shown below.
+Users having admin and webmaster rights can delete, move and rename albums by swiping an album thumbnail to the left as shown below:
 ![Delete, move and rename albums](https://github.com/Piwigo/Piwigo-Mobile/blob/master/Assets/Screenshots/Wiki/Album-DMR.png)
 
 * When deleting an album, Piwigo Mobile asks what to do with contained images. Three options are presented: 1) to keep all images, 2) to delete orphans images i.e. those not contained in other albums, and 3) to delete all images.
