@@ -1,5 +1,6 @@
 ## Version 2.2.2
-* Bug fixes
+* Copy and move images between albums
+* Minor bug fixes and improvement of the interface
 ## Version 2.2.1 — July 26, 2018
 * Minor bug fixes and improvement of the interface
 ## Version 2.2 — July 12, 2018
