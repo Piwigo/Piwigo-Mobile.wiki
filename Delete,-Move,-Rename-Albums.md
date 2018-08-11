@@ -9,6 +9,6 @@ Users having admin and webmaster rights can delete, move and rename albums by sw
 
 ![Move album](https://github.com/Piwigo/Piwigo-Mobile/blob/master/Assets/Screenshots/Wiki/Album-Move.png)
 
-* When renaming an album, Piwigo Mobile presents text fields allowing the change the name as well as the comments.
+* When renaming an album, Piwigo Mobile presents text fields allowing to change the name as well as the comments.
 
 ![Rename album](https://github.com/Piwigo/Piwigo-Mobile/blob/master/Assets/Screenshots/Wiki/Album-Rename.png)
