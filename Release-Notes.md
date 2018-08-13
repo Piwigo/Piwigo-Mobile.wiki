@@ -1,7 +1,7 @@
 ## Version 2.2.2
 * Copy and move images between albums
 * Minor bug fixes and improvement of the interface
-## Version 2.2.1 — July 26, 2018
+## Version 2.2.1 — July 25, 2018
 * Minor bug fixes and improvement of the interface
 ## Version 2.2 — July 12, 2018
 * Sub-album creations from any album
