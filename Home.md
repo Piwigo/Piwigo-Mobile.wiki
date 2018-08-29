@@ -12,7 +12,8 @@ Piwigo Mobile is a native iOS Application for [Piwigo](http://piwigo.org).
 [![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.2.4/Assets/Screenshots/Wiki/iPhoneX-Portrait-Silver-3-small.png)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.2.4/Assets/Screenshots/Wiki/iPhoneX-Portrait-Silver-3.png)
 [![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.2.4/Assets/Screenshots/Wiki/iPhoneX-Portrait-Silver-4-small.png)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.2.4/Assets/Screenshots/Wiki/iPhoneX-Portrait-Silver-4.png)
 [![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.2.4/Assets/Screenshots/Wiki/iPhoneX-Portrait-Silver-5-small.png)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.2.4/Assets/Screenshots/Wiki/iPhoneX-Portrait-Silver-5.png)
-
+[![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.2.4/Assets/Screenshots/Wiki/iPhoneX-Portrait-Silver-6-small.png)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.2.4/Assets/Screenshots/Wiki/iPhoneX-Portrait-Silver-6.png)
+[![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.2.4/Assets/Screenshots/Wiki/iPhoneX-Portrait-Silver-7-small.png)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.2.4/Assets/Screenshots/Wiki/iPhoneX-Portrait-Silver-7.png)
 ## Description
 [Piwigo Mobile](https://itunes.apple.com/fr/app/piwigo/id472225196?mt=8) for iPhone/iPad supplements the photo gallery software in the cloud [Piwigo.com](http://iwigo.com) and self-hosted Piwigo galleries (2.7 or higher):
 
