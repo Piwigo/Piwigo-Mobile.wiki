@@ -18,7 +18,7 @@ Piwigo Mobile is a native iOS Application for [Piwigo](http://piwigo.org).
 
 - Browse your albums,
 - Create new albums,
-- Delete, move and rename albums,
+- [Delete, move and rename albums](https://github.com/Piwigo/Piwigo-Mobile/wiki/Delete,-Move,-Rename-Albums),
 - Edit, download and delete photos & videos,
 - Copy and move images between albums,
 - Set a photo as album image,
