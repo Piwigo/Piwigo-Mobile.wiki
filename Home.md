@@ -1,4 +1,4 @@
-![Piwigo.org](http://piwigo.us/dev/mistic100/logo-svg/piwigo-full.svg)
+![Piwigo.org](http://piwigo.org/plugins/piwigo-piwigodotorg/images/piwigo.org.svg)
 # Welcome to the Piwigo Mobile wiki!
 
 Piwigo Mobile is a native iOS Application for [Piwigo](http://piwigo.org).
