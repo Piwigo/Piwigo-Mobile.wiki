@@ -26,7 +26,8 @@ Piwigo Mobile is a native iOS Application for [Piwigo](http://piwigo.org).
    - of modifiable size and quality,
    - with description, author, tags, EXIF metadata,
    - with or without GPS metadata,
-- Upload videos.
+- Upload videos,
+- Share photos and videos.
 
 [Piwigo Mobile](https://itunes.apple.com/us/app/piwigo/id472225196?mt=8) is compatible with the following [extensions](https://piwigo.org/ext/):
 
@@ -39,7 +40,7 @@ For video upload using your iOS device, you need the plugin on your Piwigo serve
 ## License
 The MIT License (MIT)
 
-Copyright ©2015-2018 Piwigo
+Copyright ©2015-2019 Piwigo
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
