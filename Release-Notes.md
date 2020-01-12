@@ -1,4 +1,15 @@
-## Version 2.2.6
+##Version 2.3.1 - February 15, 2019
+* Minor bug fixes and improvements of the interface
+* Improved translations
+## Version 2.3 - February 2, 2019
+* Share photos and videos
+* Increase cache size limits
+* Minor bug fixes and improvements of the interface
+* Improved translations
+## Version 2.2.7 - December 29, 2018
+* Minor bug fixes and improvements of the interface
+* Improved translations
+## Version 2.2.6 - December 20, 2018
 * Improves translations and iOS 12 compatibility
 * Minor bug fixes and improvement of the interface
 * Italian translation
