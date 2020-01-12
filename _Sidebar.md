@@ -4,3 +4,4 @@
 # [Release notes](https://github.com/Piwigo/Piwigo-Mobile/wiki/Release-Notes)
 * [v2.4 > 2.4.6](https://github.com/Piwigo/Piwigo-Mobile/wiki/Versions-2.4-to-2.4.6)
 * [v2.3 > 2.3.5](https://github.com/Piwigo/Piwigo-Mobile/wiki/Versions-2.3-to-2.3.5)
+* https://github.com/Piwigo/Piwigo-Mobile/wiki/Versions-2.2-to-2.2.7
