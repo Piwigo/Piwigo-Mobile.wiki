@@ -3,67 +3,67 @@
 * Change creation date of a photo or video
 * Option for prefixing file names before upload
 * Minor bug fixes and improvements of the interface
-## Version 2.4.5 - November 6, 2019
+## Version 2.4.5 — November 6, 2019
 * Displays your favorite photos (requires Piwigo 2.10 or later)
 * Option for presenting photos sorted manually
 * Allows Community users to create albums (with appropriate rights)
 * Minor bug fixes and improvements of the interface
-## Version 2.4.4 - October 1, 2019
+## Version 2.4.4 — October 1, 2019
 * Fix video upload issues on some servers
 * Minor bug fixes and improvements of the interface
-## Version 2.4.3 - September 25, 2019
+## Version 2.4.3 — September 25, 2019
 * iOS 13 compatibility
 * Minor bug fixes and improvements of the interface
-## Version 2.4.2 - September 3, 2019
+## Version 2.4.2 — September 3, 2019
 * Adds ability to create tags (admin users only)
 * Adds ability to change size of album thumbnails
 * Adds Retina display management
 * Minor bug fixes and improvements of the interface
-## Version 2.4.1 - August 10, 2019
+## Version 2.4.1 — August 10, 2019
 * Adds "Tags", "Most visited", "Best rated" and "Recent photos" albums
 * Minor bug fixes and improvements of the interface
-## Version 2.4 - July 15, 2019
+## Version 2.4 — July 15, 2019
 * Adds a search tool (requires iOS 11 or later)
 * Adds photo sorting by rating score
 * Faster download of album thumbnails (requires Piwigo 2.8 or later)
 * Titles of uploaded photos do not default to filenames anymore
 * Fixes impossibility to remove tags
 * Fixes inaccurate photo data in some circumstances
-## Version 2.3.5 - June 6, 2019
+## Version 2.3.5 — June 6, 2019
 * Fix a crash which sometimes happens when editing the server address after logout
-## Version 2.3.4 - May 1, 2019
+## Version 2.3.4 — May 1, 2019
 * Improved albums presentation on iPad (and iPhone)
 * Minor bug fixes and improvements of the interface
-## Version 2.3.3 - April 10, 2019
+## Version 2.3.3 — April 10, 2019
 * Minor bug fixes and improvements of the interface
-## Version 2.3.2 - March 27, 2019
+## Version 2.3.2 — March 27, 2019
 * Local photos presented in a timeline view by day before upload
 * Minor bug fixes and improvements of the interface
-## Version 2.3.1 - February 15, 2019
+## Version 2.3.1 — February 15, 2019
 * Minor bug fixes and improvements of the interface
 * Improved translations
-## Version 2.3 - February 2, 2019
+## Version 2.3 — February 2, 2019
 * Share photos and videos
 * Increase cache size limits
 * Minor bug fixes and improvements of the interface
 * Improved translations
-## Version 2.2.7 - December 29, 2018
+## Version 2.2.7 — December 29, 2018
 * Minor bug fixes and improvements of the interface
 * Improved translations
-## Version 2.2.6 - December 20, 2018
+## Version 2.2.6 — December 20, 2018
 * Improves translations and iOS 12 compatibility
 * Minor bug fixes and improvement of the interface
 * Italian translation
-## Version 2.2.5 - October 28, 2018
+## Version 2.2.5 — October 28, 2018
 * Send us feedback by email
 * Privacy policy
 * Bug fixes
-## Version 2.2.4 - September 23, 2018
+## Version 2.2.4 — September 23, 2018
 * Bug fixes
-## Version 2.2.3 - August 27, 2018
+## Version 2.2.3 — August 27, 2018
 * New album design
 * Minor bug fixes and improvement of the interface
-## Version 2.2.2 - August 14, 2018
+## Version 2.2.2 — August 14, 2018
 * Copy and move images between albums
 * Minor bug fixes and improvement of the interface
 ## Version 2.2.1 — July 25, 2018
