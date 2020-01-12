@@ -1,0 +1,29 @@
+## Release 2.0.4 — July 28, 2017
+* iPad — Fix fuzzy thumbnails and the impossibility to edit photos on iPad
+* Videos — Fix upload and download issues (VideoJS extension required on server)
+* Settings — Add options to remove titles & change thumbnails resolution
+* Improve connection reliability and inform when upload completed
+* Minor bug fixes and improvement of the interface
+## Release 2.0.3 — May 26, 2017
+* Add option to strip GPS metadata in Settings page
+* Add current cache usage in Settings page
+* Fix cache settings sometimes forgotten/reset
+* Fix upload image settings sometimes lost/reset
+## Release 2.0.2 — May 8, 2017
+* Sort criteria now identical to those of the Web app
+* Fix sort issues\n• Fix a crash encountered when adding tags to a photo before upload
+* Fix situations where the deletion of a selection of images did not work
+* Fix situations where an album did not show up after move
+* Fix a compatibility issue with iOS 10 — deprecated code
+## Release 2.0.1 — June 26, 2015
+New settings:
+* Option to resize images upon upload + Image quality is from a range of 50 - 98%
+* Ability to set a default image preview size
+* Bug fixes
+## Release 2.0 — April 24, 2015
+New native application featuring:
+* Ability to manage albums
+* View your images
+* Bulk image upload
+* Video upload and playback (VideoJS plugin must be installed)
+## Release 1.0 — October 17, 2011
