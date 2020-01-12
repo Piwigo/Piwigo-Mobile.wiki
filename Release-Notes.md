@@ -1,4 +1,4 @@
-##Version 2.3.1 - February 15, 2019
+## Version 2.3.1 - February 15, 2019
 * Minor bug fixes and improvements of the interface
 * Improved translations
 ## Version 2.3 - February 2, 2019
