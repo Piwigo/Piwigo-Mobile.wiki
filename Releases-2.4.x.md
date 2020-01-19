@@ -1,4 +1,4 @@
-## Version 2.4.6
+## Version 2.4.6 — January 16, 2020
 * Edit properties of a selection of photos
 * Change creation date of a photo or video
 * Option for prefixing file names before upload
