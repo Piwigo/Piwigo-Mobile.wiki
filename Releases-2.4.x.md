@@ -1,3 +1,6 @@
+## Version 2.4.7 — January 30, 2020
+* Chinese Simplified, Russian and Spanish translations
+* Fixes a video playback issue on some servers
 ## Version 2.4.6 — January 16, 2020
 * Edit properties of a selection of photos
 * Change creation date of a photo or video
