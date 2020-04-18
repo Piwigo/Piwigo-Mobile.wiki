@@ -1,7 +1,7 @@
 ## Version 2.4.8 — March 25, 2020
 * Piwigo warns you when:
- - a website has a certificate that is not valid,
- - before establishing an insecure connection
+    - a website has a certificate that is not valid,
+    - before establishing an insecure connection
 * Improved cache management
 * Minor bug fixes and improvements of the interface
 ## Version 2.4.7 — January 30, 2020
