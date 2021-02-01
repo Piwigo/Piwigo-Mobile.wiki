@@ -2,10 +2,10 @@ For uploading videos to your Piwigo server with Piwigo Mobile, it is advised to 
 
 Then, configure your server with the [LocalFiles Editor](https://piwigo.org/ext/extension_view.php?eid=144) extension so that it accepts video files (the list of accepted formats is shown in the Preferences page of Piwigo Mobile below the Logout button. You must logout to reload accepted formats.):
 
-    /* Configuration VideoJS — to allow video and other file types */
+    /* File extensions — to allow video and other file types */
     $conf['upload_form_all_types'] = true;
 
-    /* VideoJS — to allow special characters in your video filename */
+    /* File names — to allow special characters */
     $conf['sync_chars_regex'] = '/^[a-zA-Z0-9-_. ]+$/';
 
 Add these lines to add metadata support:
