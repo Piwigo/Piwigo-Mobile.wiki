@@ -1,9 +1,11 @@
 # How To
 * [Select Photos & Videos](https://github.com/Piwigo/Piwigo-Mobile/wiki/Multiple-Selection)
+* [Upload Photos & Videos](https://github.com/Piwigo/Piwigo-Mobile/wiki/Upload-Photos-&-Videos)
 * [Upload in the Background](https://github.com/Piwigo/Piwigo-Mobile/wiki/Upload-in-the-Background)
-* [Upload & Download Videos](https://github.com/Piwigo/Piwigo-Mobile/wiki/Upload-and-download-videos)
 * [Remove Photos from Camera Roll](https://github.com/Piwigo/Piwigo-Mobile/wiki/Remove-Photos-from-the-Camera-Roll)
 * [Delete, Move, Rename Albums](https://github.com/Piwigo/Piwigo-Mobile/wiki/Delete,-Move,-Rename-Albums)
+* [Configure Piwigo for Videos](https://github.com/Piwigo/Piwigo-Mobile/wiki/Upload-and-download-videos)
+
 # Release notes
 * [Releases 2.6.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.6.x)
 * [Releases 2.5.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.5.x)
