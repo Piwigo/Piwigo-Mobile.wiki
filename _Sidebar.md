@@ -1,4 +1,5 @@
 # How To
+* [Select images](https://github.com/Piwigo/Piwigo-Mobile/wiki/Multiple-Selection)
 * [Delete/move/rename albums](https://github.com/Piwigo/Piwigo-Mobile/wiki/Delete,-Move,-Rename-Albums)
 * [Upload/download videos](https://github.com/Piwigo/Piwigo-Mobile/wiki/Upload-and-download-videos)
 # Release notes
