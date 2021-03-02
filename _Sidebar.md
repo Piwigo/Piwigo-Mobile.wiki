@@ -2,6 +2,8 @@
 * [Delete/move/rename albums](https://github.com/Piwigo/Piwigo-Mobile/wiki/Delete,-Move,-Rename-Albums)
 * [Upload/download videos](https://github.com/Piwigo/Piwigo-Mobile/wiki/Upload-and-download-videos)
 # Release notes
+* [Releases 2.6.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.6.x)
+* [Releases 2.5.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.5.x)
 * [Releases 2.4.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.4.x)
 * [Releases 2.3.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.3.x)
 * [Releases 2.2.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.2.x)
