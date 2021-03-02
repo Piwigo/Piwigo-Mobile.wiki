@@ -4,7 +4,7 @@
 * [Upload in the Background](https://github.com/Piwigo/Piwigo-Mobile/wiki/Upload-in-the-Background)
 * [Remove Photos from Camera Roll](https://github.com/Piwigo/Piwigo-Mobile/wiki/Remove-Photos-from-the-Camera-Roll)
 * [Delete, Move, Rename Albums](https://github.com/Piwigo/Piwigo-Mobile/wiki/Delete,-Move,-Rename-Albums)
-* [Configure Piwigo for Videos](https://github.com/Piwigo/Piwigo-Mobile/wiki/Configure-Piwigo-for-Uploading-Videos)
+* [Configure Piwigo for Uploading Videos](https://github.com/Piwigo/Piwigo-Mobile/wiki/Configure-Piwigo-for-Uploading-Videos)
 
 # Release notes
 * [Releases 2.6.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.6.x)
