@@ -1,7 +1,7 @@
 # How To
 * [Select images](https://github.com/Piwigo/Piwigo-Mobile/wiki/Multiple-Selection)
 * [Upload in the Background](https://github.com/Piwigo/Piwigo-Mobile/wiki/Upload-in-the-Background)
-* [Upload/download videos](https://github.com/Piwigo/Piwigo-Mobile/wiki/Upload-and-download-videos)
+* [Upload & download videos](https://github.com/Piwigo/Piwigo-Mobile/wiki/Upload-and-download-videos)
 * [Delete/move/rename albums](https://github.com/Piwigo/Piwigo-Mobile/wiki/Delete,-Move,-Rename-Albums)
 # Release notes
 * [Releases 2.6.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.6.x)
