@@ -63,9 +63,9 @@ Add these lines to add metadata support:
 If you can install `exiftool`, `ffmpeg`, `ffprobe` and/or `mediainfo`, provide the paths of the binaries as follows (if you cannot VideoJS will use a generic thumbnail):
 
     /* VideoJS — to gather metadata and produce thumbnails */
-    // If we try to gather metadata for a video we use ffprobe or Exiftool or MediaInfo.
-    // If "mediainfo" is not visible by the web user, you can define the full path of
-    // the directory where "mediainfo" executable is.
+    // Install ffprobe or Exiftool or MediaInfo to extract metadata and produce thumbnails.
+    // Provide the full path of the executables if this is necessary.
+    // Replace the paths shown in the below example for your configuration:
     $conf['vjs_mediainfo_dir'] = '/srv/data/home/';
     $conf['vjs_exiftool_dir'] = '/srv/data/home/Image-ExifTool-11.11/';
     $conf['vjs_ffprobe_dir'] = '/srv/data/home/ffmpeg-4.0.2-64bit-static/';
