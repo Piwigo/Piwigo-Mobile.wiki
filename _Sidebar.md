@@ -8,6 +8,7 @@
 * [Configure Piwigo for Uploading Videos](https://github.com/Piwigo/Piwigo-Mobile/wiki/Configure-Piwigo-for-Uploading-Videos)
 
 # Release notes
+* [Releases 2.7.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.7.x)
 * [Releases 2.6.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.6.x)
 * [Releases 2.5.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.5.x)
 * [Releases 2.4.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.4.x)
