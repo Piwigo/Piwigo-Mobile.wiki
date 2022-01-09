@@ -1,4 +1,4 @@
-## Version 2.8.2
+## Version 2.8.2 — November 26, 2021
 * Enables Community users to upload in the background and auto-upload photos and videos
 * Fixes a compatibility issue with Piwigo 12
 * Minor bug fixes and improvements of the interface
