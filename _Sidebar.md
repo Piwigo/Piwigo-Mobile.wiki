@@ -9,7 +9,7 @@
 
 # Release notes
 * [Releases 2.11.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.11.x)
-* [Release 2.10.0](https://github.com/Piwigo/Piwigo-Mobile/wiki/Release-2.10.x)
+* [Releases 2.10.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.10.x)
 * [Releases 2.9.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.9.x)
 * [Releases 2.8.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.8.x)
 * [Releases 2.7.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.7.x)
