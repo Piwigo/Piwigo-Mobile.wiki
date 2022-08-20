@@ -1,14 +1,32 @@
+## Versions 2.12.4 — August 16, 2022
+* Removes superfluous line feed at the end of (HTML encoded) photo descriptions
+* Fixes colour of image description after rotation of device
+* Fixes album descriptions not displayed in album list
+* Fixes a crash occurring when logging out
+* Fixes a crash occurring when an email address cannot be retrieved from a certificate
+* Improves the management of the video player
+
 ## Versions 2.12.3 — August 7, 2022
-* Bug fixes
+* Fixes a crash occurring in some circumstances when resuming upload operations.
 
 ## Versions 2.12.2 — August 2, 2022
+* Decodes HTML encoded descriptions of albums and photos
+* Adds help view showing how to jump back to a parent album
+* Changes icon used to display help views
+* Improves session management
+* Improves multitasking use on iPad
 * Fixes a crash occurring on iOS 9-12 when displaying the upload request queue
-* Minor bug fixes and improvements of the interface
+* Fixes upload manager not skip photos deleted from the Photo Library
+* Fixes album description text view not very accessible before uploading
 
 ## Version 2.12.1 — July 10, 2022
 * Fixes a crash occurring on iOS 9-13 when changing tags allocated to photos
+* Fixes a rare crash occurring when album data are unknown
+* Fixes correction of photo URLs
 
 ## Version 2.12.0 — July 3, 2022
-* Select a tag faster with the search bar
-* Code modernization
-* Bug fixes
+• You can now select a tag faster with the search bar
+* Fixes rare crash occurring when uploading photos/videos
+* Fixes potential existence of duplicates after upload
+* Improves the management of tags in the persistent database
+* Routines related with the display of albums and photos/videos, including favorites, best rated, most visited, tagged and recent ones translated into Swift.
