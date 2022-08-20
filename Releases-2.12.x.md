@@ -25,7 +25,7 @@
 * Fixes correction of photo URLs
 
 ## Version 2.12.0 — July 3, 2022
-* You can now select a tag faster with the search bar
+* Adds a search bar for selecting tags faster
 * Fixes rare crash occurring when uploading photos/videos
 * Fixes potential existence of duplicates after upload
 * Improves the management of tags in the persistent database
