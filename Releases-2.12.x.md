@@ -1,3 +1,7 @@
+## Versions 2.12.5
+* Fixes situation where Settings are inaccessible after restoration of the default album when it is not the root album
+* Fixes back button undefined or non-properly set after scene restoration or when album data was changed on the server
+
 ## Versions 2.12.4 — August 16, 2022
 * Removes superfluous line feed at the end of (HTML encoded) photo descriptions
 * Fixes colour of image description after rotation of device
