@@ -1,6 +1,7 @@
-## Versions 2.12.5
+## Versions 2.12.5 — August 26, 2022
 * Fixes the impossibility to return to Settings after having killed and restarted the app when the default album is not the root album
 * Fixes back button undefined or non-properly set after scene restoration or when album data was changed on the server
+* Fixes a rare crash occurring when re-logging in in the background.
 
 ## Versions 2.12.4 — August 16, 2022
 * Removes superfluous line feed at the end of (HTML encoded) photo descriptions
