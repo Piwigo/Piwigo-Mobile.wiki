@@ -1,3 +1,13 @@
+## Versions 2.12.7 — December 19, 2022
+* Fixes #528 by only setting the required parameters
+* Fixes crash occurring when retrieving the email contained in a certificate
+* Improves translations
+
+## Versions 2.12.6 — November 21, 2022
+* Fixes crash due to wrong index determination
+* Fixes crash occurring when self is nil
+* Fixes rare crash occurring when calling reloginAnRetry() and didProgress is false
+
 ## Versions 2.12.5 — August 26, 2022
 * Fixes the impossibility to return to Settings after having killed and restarted the app when the default album is not the root album
 * Fixes back button undefined or non-properly set after scene restoration or when album data was changed on the server
