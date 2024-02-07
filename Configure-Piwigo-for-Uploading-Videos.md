@@ -1,6 +1,6 @@
 For uploading videos to your Piwigo server with Piwigo Mobile, it is advised to install the [VideoJS](https://piwigo.org/ext/extension_view.php?eid=610) extension as explained [here](https://github.com/xbgmsharp/piwigo-videojs/wiki/How-to-add-videos).
 
-Then, configure your server with the [LocalFiles Editor](https://piwigo.org/ext/extension_view.php?eid=144) extension so that it accepts video files. **It is highly recommended to not add the MOV format which is not handled by web browsers**. To check that the Piwigo Mobile app accepts the new formats, look at the list of accepted formats shown in the Preferences page below the Logout button (please logout to reload accepted formats after changing settings on the server):
+Then, configure your server with the [LocalFiles Editor](https://piwigo.org/ext/extension_view.php?eid=144) extension so that it accepts video files. [It is highly recommended to not add the MOV format which is supported by a very few web browsers](https://caniuse.com/?search=video%20format). To check that the Piwigo Mobile app accepts the new formats, look at the list of accepted formats shown in the Preferences page below the Logout button (please logout to reload accepted formats after changing settings on the server):
 
     /* File extensions — to allow video and other file types */
     $conf['file_ext'] = array_merge(
