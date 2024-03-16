@@ -1,3 +1,13 @@
+## Version 3.1.4 — February 27, 2024
+* Fixes a crash occurring on iOS 12
+
+## Version 3.1.3 — February 11, 2024
+* Bug fixes
+
+## Version 3.1.2 — February 1, 2024
+* Requests Piwigo server update if necessary
+* Bug fixes
+
 ## Version 3.1.1 — December 1, 2023
 * Fixes #257 i.e. updates server statistics (requires Piwigo 14)
 * Fixes #560 a crash occurring when accessing a Piwigo for the first time with "IP:port"
