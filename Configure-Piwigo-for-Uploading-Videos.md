@@ -7,7 +7,6 @@ Then, configure your server with the [LocalFiles Editor](https://piwigo.org/ext/
         $conf['picture_ext'],
         array('tif','tiff','mp4','m4v','mpg','ogg','ogv','webm','webmv')
     );
-    $conf['graphics_library'] = 'ext_imagick';
     $conf['upload_form_all_types'] = true;
 
     /* File names — to allow special characters */
