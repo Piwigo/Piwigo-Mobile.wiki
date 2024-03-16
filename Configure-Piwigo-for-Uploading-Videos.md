@@ -4,8 +4,8 @@ Then, configure your server with the [LocalFiles Editor](https://piwigo.org/ext/
 
     /* File extensions — to allow video and other file types */
     $conf['file_ext'] = array_merge(
-    $conf['picture_ext'],
-        array('heic','tif','tiff','mp4','m4v','mpg','ogg','ogv','webm','webmv')
+        $conf['picture_ext'],
+        array('tif','tiff','mp4','m4v','mpg','ogg','ogv','webm','webmv')
     );
     $conf['graphics_library'] = 'ext_imagick';
     $conf['upload_form_all_types'] = true;
