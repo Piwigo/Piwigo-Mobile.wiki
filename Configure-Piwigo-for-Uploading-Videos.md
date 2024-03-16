@@ -1,4 +1,4 @@
-For uploading videos to your Piwigo server with Piwigo Mobile, it is advised to install the [VideoJS](https://piwigo.org/ext/extension_view.php?eid=610) extension as explained [here](https://github.com/xbgmsharp/piwigo-videojs/wiki/How-to-add-videos).
+For uploading videos to your Piwigo server, please install the [VideoJS](https://piwigo.org/ext/extension_view.php?eid=610) extension as explained below and also [here](https://github.com/xbgmsharp/piwigo-videojs/wiki/How-to-add-videos).
 
 Then, configure your server with the [LocalFiles Editor](https://piwigo.org/ext/extension_view.php?eid=144) extension so that it accepts video files. [It is highly recommended to not add the MOV format which is supported by a very few web browsers](https://caniuse.com/?search=video%20format). To check that the Piwigo Mobile app accepts the new formats, look at the list of accepted formats shown in the Preferences page below the Logout button (please logout to reload accepted formats after changing settings on the server):
 
@@ -77,6 +77,3 @@ iOS devices record [HEVC](https://en.wikipedia.org/wiki/High_Efficiency_Video_Co
 ***
 Video presented with toolbar:
 [[https://github.com/Piwigo/Piwigo-Mobile/blob/791754f4a1cd177a24938e76cc4840a6b54ea992/Assets/Images%20-%20Wiki/Video-PlayingToolbar.PNG|alt=Video with toolbar]]
-***
-Video thumbnail with play button:
-[[https://github.com/Piwigo/Piwigo-Mobile/blob/791754f4a1cd177a24938e76cc4840a6b54ea992/Assets/Images%20-%20Wiki/Video-Thumbnail.PNG|alt=Video thumbnail with play button]]
