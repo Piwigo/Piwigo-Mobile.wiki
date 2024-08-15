@@ -1,6 +1,6 @@
-For uploading videos to your Piwigo server, please install the [VideoJS](https://piwigo.org/ext/extension_view.php?eid=610) extension as explained below and also [here](https://github.com/xbgmsharp/piwigo-videojs/wiki/How-to-add-videos).
+For uploading videos to your Piwigo server, please install the [VideoJS](https://piwigo.org/ext/extension_view.php?eid=610) extension as explained below but also [here](https://github.com/xbgmsharp/piwigo-videojs/wiki/How-to-add-videos).
 
-Then, configure your server with the [LocalFiles Editor](https://piwigo.org/ext/extension_view.php?eid=144) extension so that it accepts video files. [It is highly recommended to not add the MOV format which is supported by a very few web browsers](https://caniuse.com/?search=video%20format). To check that the Piwigo Mobile app accepts the new formats, look at the list of accepted formats shown in the Preferences page below the Logout button (please logout to reload accepted formats after changing settings on the server):
+Then, configure your server with the [LocalFiles Editor](https://piwigo.org/ext/extension_view.php?eid=144) extension so that it accepts video files. [It is highly recommended to not add the MOV format which is supported by only a very few web browsers](https://caniuse.com/?search=video%20format). To check that the Piwigo Mobile app accepts the new formats, look at the list of accepted formats shown in the Preferences page below the Logout button (please logout to reload accepted formats after changing settings on the server):
 
     /* Photo file formats — to allow HEIC with Piwigo 14+ if an appropriate image library available */
     $conf['picture_ext'] = array('jpg','jpeg','png','gif','webp','heic');
@@ -62,16 +62,35 @@ Add these lines to add metadata support:
       'rotation',
       );    
 
-If you can install `exiftool`, `ffmpeg`, `ffprobe` and/or `mediainfo`, provide the paths of the binaries as follows (if you cannot VideoJS will use a generic thumbnail):
+VideoJS requires `MediaInfo` or `ffprobe` or `Exiftool` to retrieve metadata, and `ffmpeg` to produce posters i.e. thumbnails:
+* If you can compile `MediaInfo` on your server, download the source code from the [MediaInfo website](https://mediaarea.net/en/MediaInfo/Download). Add the necessary libraries if needed and compile it. Then, enter the path to the `MediaInfo` directory as shown below so that the plugin knows how to call it.
+* If you cannot compile software on your server for some reason, `ExifTool` is the solution because it is a platform-independent Perl library delivered with a command-line application. Download the [ExifTool version](https://exiftool.org) corresponding to your server and make it executable. Then, enter the path to the `ExifTool` directory as shown below so that the plugin knows how to call it.
+* `ffmpeg` and `ffprobe` binaries (executables) can be downloaded from [FFbinaries](https://ffbinaries.com/downloads) for most platforms. So in most cases, it is not necessary to compile the [FFmpeg](https://ffmpeg.org/download.html) source code. Once it is installed and made executable, enter the path to the `FFmpeg` directory as shown below so that the plugin knows how to call it.
+
+Copy/paste the below lines in LocalFiles Editor and replace the paths with those of your server. Put the lines in comment for the software that are not available (by adding `//` at the beginning):
 
     /* VideoJS — to gather metadata and produce thumbnails */
-    // Install ffprobe or Exiftool or MediaInfo to extract metadata and produce thumbnails.
-    // Provide the full path of the executables if this is necessary.
-    // Replace the paths shown in the below example for your configuration:
-    $conf['vjs_mediainfo_dir'] = '/srv/data/home/';
-    $conf['vjs_exiftool_dir'] = '/srv/data/home/Image-ExifTool-11.11/';
-    $conf['vjs_ffprobe_dir'] = '/srv/data/home/ffmpeg-4.0.2-64bit-static/';
-    $conf['ffmpeg_dir'] = '/srv/data/home/ffmpeg-4.0.2-64bit-static/';
+    // - requires 'MediaInfo' or 'ffprobe' or 'Exiftool' to sync metadata
+    // - requires 'FFmpeg' to produce posters i.e. thumbnails
+    // - define below the full path of the directories of the available executables
+    //=> MediaInfo:
+    //   1. download the source from https://mediaarea.net/en/MediaInfo/Download
+    //   2. compile the source as explained here: https://github.com/MediaArea/MediaInfo
+    //   3. check with './mediainfo --version' (on Linux)
+    $conf['vjs_mediainfo_dir'] = '/home/clients/.../mediainfo/';
+    //=> ExifTool:
+    //   1. download the library and CLI from https://exiftool.org
+    //   2. make it executable with e.g. chmod +x exiftool on Linux
+    //   3. check it with e.g. './exiftool -ver' on Linux
+    $conf['vjs_exiftool_dir'] = '/home/clients/.../exiftool/Image-ExifTool-12.92/';
+    //=> FFmpeg:
+    //   1. download binaries from https://ffbinaries.com/downloads
+    //   2. on Linux: make ffmpeg and ffprobe executable with:
+    //      > chmod +x ffmpeg
+    //      > chmod +x ffprobe
+    //   3. check it with e.g. './ffmpeg -version' on Linux
+    $conf['vjs_ffprobe_dir'] = '/home/clients/.../ffmpeg/ffmpag-6.1/';
+    $conf['vjs_ffmpeg_dir'] = '/home/clients/.../ffmpeg/ffmpag-6.1/';
 
 Playing video with Piwigo Mobile:
 [[https://github.com/Piwigo/Piwigo-Mobile/blob/791754f4a1cd177a24938e76cc4840a6b54ea992/Assets/Images%20-%20Wiki/Video-Playing.PNG|alt=Video Playing]]
