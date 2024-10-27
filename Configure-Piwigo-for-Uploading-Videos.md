@@ -2,14 +2,12 @@ For uploading videos to your Piwigo server, please install the [VideoJS](https:/
 
 Then, configure your server with the [LocalFiles Editor](https://piwigo.org/ext/extension_view.php?eid=144) extension so that it accepts video files. [It is highly recommended to not add the MOV format which is supported by only a very few web browsers](https://caniuse.com/?search=video%20format). To check that the Piwigo Mobile app accepts the new formats, look at the list of accepted formats shown in the Preferences page below the Logout button (please logout to reload accepted formats after changing settings on the server):
 
-    /* Photo file formats — to allow HEIC with Piwigo 14+ if an appropriate image library available */
-    $conf['picture_ext'] = array('jpg','jpeg','png','gif','webp','heic');
-
     /* File extensions — to allow video and other file types */
     $conf['file_ext'] = array_merge(
         $conf['picture_ext'],
-        array('tif','tiff','mp4','m4v','mpg','ogg','ogv','webm','webmv')
+        array('heic','tif','tiff','mp4','m4v','mpg','ogg','ogv','webm','webmv')
     );
+    $conf['graphics_library'] = 'ext_imagick';
     $conf['upload_form_all_types'] = true;
 
     /* File names — to allow special characters */
