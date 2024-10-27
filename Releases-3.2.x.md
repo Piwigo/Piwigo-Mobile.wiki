@@ -1,4 +1,4 @@
-## Version 3.2.3
+## Version 3.2.3 — October 17, 2024
 * Fixes thumbnails and photos appearing blurred in some circumstances.
 * Fixes creation dates offset by the time zone and daylight saving time (iOS 18)
 * Fixes memory leaks
