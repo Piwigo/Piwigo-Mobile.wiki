@@ -1,5 +1,7 @@
 ## Version 3.2.3
-* Fixes max size of downsampled images (was creating too small images in some circumstances)
+* Fixes thumbnails and photos appearing blurred in some circumstances.
+* Fixes creation dates offset by the time zone and daylight saving time (iOS 18)
+* Fixes memory leaks
 
 ## Version 3.2.2 — September 12, 2024
 * Introduces dark and tinted iOS 18 icons.
