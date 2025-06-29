@@ -6,6 +6,7 @@
 * [Manage Upload Requests](https://github.com/Piwigo/Piwigo-Mobile/wiki/Manage-Upload-Requests)
 * [Remove Photos from the Camera Roll](https://github.com/Piwigo/Piwigo-Mobile/wiki/Remove-Photos-from-the-Camera-Roll)
 * [Delete, Move, Rename Albums](https://github.com/Piwigo/Piwigo-Mobile/wiki/Delete,-Move,-Rename-Albums)
+* [Auto-Uploading](https://github.com/Piwigo/Piwigo-Mobile/wiki/Auto%E2%80%90Uploading)
 * [Configure Piwigo for Uploading Videos](https://github.com/Piwigo/Piwigo-Mobile/wiki/Configure-Piwigo-for-Uploading-Videos)
 
 # Release notes
