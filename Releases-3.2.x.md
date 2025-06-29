@@ -1,3 +1,33 @@
+## Version 3.2.5 — February 16, 2025
+* Brings a much smoother album scrolling
+* Displays the progress when fetching data of an album of more than 200 photos
+* Improves the download of thumbnails in an album
+* Constrains album/image footers so that they do not exceed the width of the view
+* Displays album/image placeholders until images are loaded and scaled
+* Does not display "No album in your Piwigo…" in Search mode
+* Displays "Clearing the cache" instead of "Loading…" when clearing a cache
+* Corrects the number of Best rated/Most visited photos that is sometimes wrong
+* Fixes crashs occurring from time to time when updating the content of an album
+* Fixes a crash happening when the app fails to retrieve image data
+* Fixes a crash occurring sometimes when updating the history log of the server
+* Fixes situations where an album is emptied after fetching data from the server
+* Fixes a crash occurring right before displaying an album
+* Fixes absence of space between album and image collections
+* Fixes situations where the list of Most visited photos is incomplete
+* Fixes rare situations where the thumbnail of a photo is not displayed
+* Fixes small album updates issues
+* Fixes rotation issues mostly due to server latency
+
+## Version 3.2.4 — January 30, 2025
+* Only upload missing chunks when re-uploading a photo/video
+* Reduces issues encountered with server having limited resources
+* Auto-starts playing a video and repeats playing in a loop
+* Fixes the animation of the upload queue during uploads
+* Fixes the unexpected halt of the upload manager after a long series of uploads
+* Fixes an issue sometimes preventing the display of album thumbnails
+* Fixes a situation where the number of recent albums displayed could exceed the limit set by the user
+* Reduces memory footprint when playing several videos
+
 ## Version 3.2.3 — October 17, 2024
 * Fixes thumbnails and photos appearing blurred in some circumstances.
 * Fixes creation dates offset by the time zone and daylight saving time (iOS 18)
