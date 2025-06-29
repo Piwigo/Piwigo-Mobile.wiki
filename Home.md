@@ -32,16 +32,19 @@ Piwigo Mobile is a native iOS Application for [Piwigo](http://piwigo.org).
 
 [Piwigo Mobile](https://itunes.apple.com/us/app/piwigo/id472225196?mt=8) is compatible with the following [extensions](https://piwigo.org/ext/):
 
-- [Community](https://piwigo.org/ext/extension_view.php?eid=303): allows non-admin users to add photos
-- [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610): adds video support
+- [Community](https://piwigo.org/ext/index.php?eid=303): allows users to create albums and add photos
+- [rotateImage](https://piwigo.org/ext/index.php?eid=578): enables the rotation of uploaded images
+- [piwigo-videojs](http://piwigo.org/ext/index.php?eid=610): adds video support
 
 ## Videos 
-For video upload using your iOS device, you need the plugin on your Piwigo server titled "[piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610)". After you have installed this plugin, you will need to allow for video file types to be uploaded by following [these instructions](https://github.com/xbgmsharp/piwigo-videojs/wiki/How-to-add-videos).
+For uploading videos with your iOS device, make sure the [piwigo-videojs](http://piwigo.org/ext/extension_view.php?eid=610) plugin is installed on your Piwigo server. The wiki contains some [instructions](https://github.com/xbgmsharp/piwigo-videojs/wiki/How-to-add-videos) for installing it.
+
+Your Piwigo server will generate a poster of each uploaded video with [FFmpeg](http://www.ffmpeg.org) (or [avconv](https://libav.org/documentation/avconv.html) from [Libdav](https://libav.org)). If neither of these solutions is installed, the upload may fail. From to our experience, we recommand to install the 'true' [FFmpeg](http://www.ffmpeg.org).
 
 ## License
 The MIT License (MIT)
 
-Copyright ©2015-2023 Piwigo
+Copyright ©2015-2025 Piwigo
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
