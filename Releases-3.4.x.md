@@ -1,3 +1,4 @@
+## Version 3.4 — June 29, 2025
 - Dark and tinted app icons
 - Options for modifying file names before upload
 - "Wi-Fi Only" option hidden on devices without cellular
