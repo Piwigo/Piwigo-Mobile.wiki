@@ -5,13 +5,13 @@ Piwigo Mobile is a native iOS Application for [Piwigo](http://piwigo.org).
 
 [Piwigo](http://piwigo.org) is a **free and opensource** web photo gallery, built by an active community of users and developers.
 
-[![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.9/Assets/Images%20-%20Wiki/iPhone%2013%20Pro%20-%201%20small.png)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.9/Assets/Images%20-%20Wiki/iPhone%2013%20Pro%20-%201.png)
-[![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.9/Assets/Images%20-%20Wiki/iPhone%2013%20Pro%20-%202%20small.png)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.9/Assets/Images%20-%20Wiki/iPhone%2013%20Pro%20-%202.png)
-[![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.9/Assets/Images%20-%20Wiki/iPhone%2013%20Pro%20-%203%20small.png)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.9/Assets/Images%20-%20Wiki/iPhone%2013%20Pro%20-%203.png)
-[![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.9/Assets/Images%20-%20Wiki/iPhone%2013%20Pro%20-%204%20small.png)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.9/Assets/Images%20-%20Wiki/iPhone%2013%20Pro%20-%204.png)
-[![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.9/Assets/Images%20-%20Wiki/iPhone%2013%20Pro%20-%205%20small.png)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.9/Assets/Images%20-%20Wiki/iPhone%2013%20Pro%20-%205.png)
-[![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.9/Assets/Images%20-%20Wiki/iPhone%2013%20Pro%20-%206%20small.png)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.9/Assets/Images%20-%20Wiki/iPhone%2013%20Pro%20-%206.png)
-[![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.9/Assets/Images%20-%20Wiki/iPhone%2013%20Pro%20-%207%20small.png)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/v2.9/Assets/Images%20-%20Wiki/iPhone%2013%20Pro%20-%207.png)
+[![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2016%20Pro/01-small.png)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2016%20Pro/01.png)
+[![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2016%20Pro/02-small.png)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2016%20Pro/02.png)
+[![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2016%20Pro/03-small.png)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2016%20Pro/03.png)
+[![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2016%20Pro/04-small.png)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2016%20Pro/04.png)
+[![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2016%20Pro/05-small.png)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2016%20Pro/05.png)
+[![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2016%20Pro/06-small.png)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2016%20Pro/06.png)
+[![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2016%20Pro/07-small.png)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2016%20Pro/07.png)
 
 [Piwigo](http://piwigo.org) empowers you to create your own photo gallery on the web and includes many powerful features such as albums, tags, geolocation, many levels of customisation, upload by visitors, privacy, calendar or statistics.
 ## Description
