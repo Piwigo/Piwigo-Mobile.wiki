@@ -7,7 +7,7 @@ Users having admin and webmaster rights can delete, move and rename albums by sw
 * When renaming an album, Piwigo Mobile presents text fields allowing to change the name and the description.
 
 When displaying albums with their description, swipe the album to the left for accessing the commands:
-![Albums](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Help/iPhone%2016%20Pro/help03.png)
+![Albums](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Help/iPhone%2017%20Pro/help03.png)
 
 When albums are not displayed with their description, long-press an album for accessing the commands:
-![Albums](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Help/iPhone%2016%20Pro/help09.png)
+![Albums](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Help/iPhone%2017%20Pro/help09.png)
