@@ -11,7 +11,7 @@ Piwigo Mobile is a native iOS Application for [Piwigo](http://piwigo.org).
 [![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2017%20Pro/04-small.webp)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2017%20Pro/04.webp)
 [![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2017%20Pro/05-small.webp)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2017%20Pro/05.webp)
 [![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2017%20Pro/06-small.webp)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2017%20Pro/06.webp)
-[![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2017%20Pro/07-small.webp)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2015%20Pro/07.webp)
+[![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2017%20Pro/07-small.webp)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2017%20Pro/07.webp)
 
 [Piwigo](http://piwigo.org) empowers you to create your own photo gallery on the web and includes many powerful features such as albums, tags, geolocation, many levels of customisation, upload by visitors, privacy, calendar or statistics.
 ## Description
