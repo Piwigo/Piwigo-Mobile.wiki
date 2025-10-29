@@ -1,3 +1,17 @@
+## Version 3.4.1 — July 26, 2025
+- Adds Home screen quick actions to immediately see favorites or recent photos
+- Improves translations
+
+### Improvements
+- Migrate strings to string catalogs
+- Improves compatibility with Swift 6
+
+### Bug fixes
+- Resets the list of albums being fetched so that the next session can refetch album data
+- Fixes previewed image position and size on iPad in non-fullscreen mode
+- Fixes scenes not all closed during a logout on iPad
+- Fixes crashes introduced by the migrations to string catalogs and Swift 6
+
 ## Version 3.4 — June 29, 2025
 - Dark and tinted app icons
 - Options for modifying file names before upload
