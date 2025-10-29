@@ -97,9 +97,9 @@ If you encounter difficulties, for example to determine the full paths, add the 
     $conf['show_php_errors_on_frontend'] = true;
 
 Playing video with Piwigo Mobile:
-[[https://github.com/Piwigo/Piwigo-Mobile/blob/791754f4a1cd177a24938e76cc4840a6b54ea992/Assets/Images%20-%20Wiki/Video-Playing.PNG|alt=Video Playing]]
+![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/Video-playing-without-controls.webp)
 
 iOS devices record [HEVC](https://en.wikipedia.org/wiki/High_Efficiency_Video_Coding) or [H.264](https://en.wikipedia.org/wiki/H.264/MPEG-4_AVC) movies. The iOS app converts and uploads these movies to Piwigo servers in MP4 format for compatibility with VideoJS and web servers. You can then watch the movies stored on your server with the iOS app (streaming). You can also download and share MP4 movies with your iOS device.
 ***
-Video presented with toolbar:
-[[https://github.com/Piwigo/Piwigo-Mobile/blob/791754f4a1cd177a24938e76cc4840a6b54ea992/Assets/Images%20-%20Wiki/Video-PlayingToolbar.PNG|alt=Video with toolbar]]
+Video presented with controls:
+![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/Video-playing-with-controls.webp)
