@@ -5,8 +5,8 @@
 * Enter the photos parameters and upload settings that will be applied to the selection and press Upload.
 * Once the upload requests are submitted, you can browse albums, submit other requests or leave the app.
 
-![Uploading Photos](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Help/iPhone%2016%20Pro/help05-top.png)
+![Uploading Photos](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Help/iPhone%2017%20Pro/help05-top.png)
 
 The number of upload requests to process is indicated inside the Upload Queue button:
 
-![Uploads in Progress](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Help/iPhone%2016%20Pro/help05-bot.png)
+![Uploads in Progress](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Help/iPhone%2017%20Pro/help05-bot.png)
