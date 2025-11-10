@@ -29,4 +29,4 @@
 * [Releases 2.3.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.3.x)
 * [Releases 2.2.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.2.x)
 * [Releases 2.1.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.1.x)
-* [Releases 1 and 2.0.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-1-and-2.0.x)
+* [Releases 1 to 2.5.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-1-to-2.5.x)
