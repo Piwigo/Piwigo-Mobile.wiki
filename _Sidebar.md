@@ -11,11 +11,11 @@
 
 # Release notes
 * [Releases 4.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-4.x)
-* [Releases 3.5.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-3.5.x)
+* [Releases 3.5.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-3.5.1)
 * [Releases 3.4.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-3.4.x)
 * [Releases 3.3.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-3.3.x)
 * [Releases 3.2.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-3.2.x)
 * [Releases 3.1.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-3.1.x)
-* [Releases 3 to 3.5.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-3-to-3.5.x)
+* [Releases 3 to 3.5.1](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-3-to-3.5.1)
 * [Releases 2.6 to 2.12.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.6-to-2.12.x)
 * [Releases 1 to 2.5.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-1-to-2.5.x)
