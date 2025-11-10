@@ -13,4 +13,4 @@
 * [Releases 4.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-4.x)
 * [Releases 3 to 3.5.1](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-3-to-3.5.1)
 * [Releases 2.6 to 2.12.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-2.6-to-2.12.x)
-* [Releases 1 to 2.5.x](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-1-to-2.5.x)
+* [Releases 1 to 2.5.4](https://github.com/Piwigo/Piwigo-Mobile/wiki/Releases-1-to-2.5.4)
