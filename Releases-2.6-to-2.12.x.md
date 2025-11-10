@@ -11,7 +11,7 @@
 * Code modernization
 * Bug fixes
 
-## Version 2.10.0 — May 20, 2022
+## Version 2.10 — May 20, 2022
 * Adds App Lock, a feature for hiding your albums behind Face ID, Touch ID and a passcode
 * Ability to clear the clipboard after a delay for protecting your privacy
 * Returns to the last viewed album when the app was terminated (e.g. by iOS)
