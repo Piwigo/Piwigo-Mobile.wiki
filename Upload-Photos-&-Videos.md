@@ -14,6 +14,6 @@ The number of upload requests to process is indicated inside the Upload Queue bu
 
 ### From another App:
 * Select the photos and videos you wish to upload to your Piwigo (up to 10)
-* Tap on the [share] button and select the Piwigo icon
+* Tap on the [share] button and select the Piwigo Mobile icon
 * Select the album into which you want to upload them
 * Enter the photos parameters and upload settings that will be applied to the selection and tap on the [up-arrow] icon.
