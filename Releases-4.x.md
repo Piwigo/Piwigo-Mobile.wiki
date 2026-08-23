@@ -1,26 +1,82 @@
+## Version 4.3 - August 1, 2026
+### Improvements:
+• Shows menu with Select option instead of disabling the whole menu
+• Refresh album data once a day in the background
+• Suggests the "Delete after upload" option when photos/videos are shared from the Photos app
+• Improves scroll performance
+• Adds ability to upload PDF files stored in the clipboard
+• Speeds up the appearance of the logs
+• Adds data to logs and feedback mails
+• Shows Pigolabs instead of author names
+
+### Bug fixes:
+• Fixes created album not showing up
+• Fixes image thumbnails not immediately displayed after upload
+• Fixes upload manager not suggesting to delete uploaded photos when returning to the app
+• Fixes freshly uploaded images presented with placeholder instead of correct image
+• Fixes colour and starting value of upload progress bars
+• Fixes the non-disappearance of the Clipboard row in some situations
+• Fixes the non-application of the expiration date of the clipboard in some cases
+• Fixes Upload Queue button not deleting failed upload requests immediately
+• Fixes uploads not always resumed with the most appropriate foreground or background task
+• Fixes a situation where the video preparation did end without reporting an error
+• Fixes a bug preventing the conversion of some videos (e.g. slow-motion video)
+• Fixes crashes occurring when trying to upload a photo stored in the clipboard
+
+## Version 4.2.4 - July 1, 2026
+- Fixes a bug allowing the presence of duplicate albums in cache
+- Fixes the position of the cache selection view when the user does not have administrator rights
+- Prevents albums from being selected when automatic download mode is enabled
+- Removes automatic download requests from the queue when the option is disabled
+- Replaces the maximum number of simultaneous transfers with the maximum number of simultaneous connections
+- Dynamically changes the maximum number of simultaneous connections
+- Corrects the error returned when attempting to download with an unknown password
+- Logs the app out when API keys are not provided
+- Fixes the issue where album properties were not updated during the download
+- Fixes failures in background downloads in certain situations
+- Returns logs in local time (instead of UTC)
+
+## Version 4.2.3 - May 29, 2026
+- Fixes an uploads issue encountered when 2FA is enabled
+- Pauses downloads when the device needs to cool down
+- Reduces the default number of simultaneous downloads to 2
+- Prevents flickering in albums displayed with a description
+- Improves the downloading of thumbnails in albums containing a large number of photos
+- Limits the number of simultaneous thumbnail downloads to prevent server overload
+- Fixes a crash that sometimes occurred when downloading thumbnails 
+
+## Version 4.2.2 - May 24, 2026
+- Fixed a bug related with the auto-upload option
+- Improved translations
+
+## Version 4.2.1 - May 9, 2026
+Adds help pages explaining how to:
+- show photos and videos on a TV or Mac
+- format descriptions using HTML tags
+
 ## Version 4.2 - May 1, 2026
 ### New
-- improved translations
-- faster uploads and advanced upload options
-- continues uploads in the background after switching to another app
-- speeds up the presentation of albums stored on the device before upload
-- shares JSON data and logs in a file via AirDrop and groups logs by millisecond
+- Improved translations
+- Faster uploads and advanced upload options
+- Continues uploads in the background after switching to another app
+- Speeds up the presentation of albums stored on the device before upload
+- Shares JSON data and logs in a file via AirDrop and groups logs by millisecond
 
 ### Bug fixes
-- fixes incomplete tag lists
-- fixes wrong thumbnail corners sometimes shown in the upload queue
-- fixes the flickering of the progress ring during exchanges with the server 
-- fixes the HUD appearance in the absence of button
-- fixes situations where failed uploads could not be resumed
-- fixes upload button not presented to 'generic' Community users
-- fixes app not dismissing HUD before displaying error when deleting an album
-- fixed an issue that prevented the download queue button icon from reappearing after power-saving mode was disabled
-- fixes a crash occurring when a Community user edits parameters
-- fixes a crash occurring when a Community user tries to select the Piwigo album for auto-uploads for the first time
-- fixes rare instances where server data did not appear in Settings
-- fixes rare instances where the number of upload requests was not up to date
-- fixes a crash occurring rarely when retrieving or sharing photos
-- does not suggest to delete device assets when there is none to delete
+- Fixes incomplete tag lists
+- Fixes wrong thumbnail corners sometimes shown in the upload queue
+- Fixes the flickering of the progress ring during exchanges with the server 
+- Fixes the HUD appearance in the absence of button
+- Fixes situations where failed uploads could not be resumed
+- Fixes upload button not presented to 'generic' Community users
+- Fixes app not dismissing HUD before displaying error when deleting an album
+- Fixed an issue that prevented the download queue button icon from reappearing after power-saving mode was disabled
+- Fixes a crash occurring when a Community user edits parameters
+- Fixes a crash occurring when a Community user tries to select the Piwigo album for auto-uploads for the first time
+- Fixes rare instances where server data did not appear in Settings
+- Fixes rare instances where the number of upload requests was not up to date
+- Fixes a crash occurring rarely when retrieving or sharing photos
+- Does not suggest to delete device assets when there is none to delete
 
 ## Version 4.1.4 - March 25, 2026
 Fixes a crash occurring when:
