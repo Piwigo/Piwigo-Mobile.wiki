@@ -1,4 +1,19 @@
-## Version 4.1.1 - November 2025
+## Version 4.1.3 - December 20, 2025
+- Piwigo 16 compatibility:
+    - Adds 3xLarge and 4xLarge derivatives
+    - Manages multi-language album and image descriptions
+- Changes icon shown in upload queue button when an issue is encountered
+- Fixes undefined preview image size in rare occasions
+- Fixes a crash occurring when fetching image data from the server
+- Fixes a few translations (regression)
+
+## Version 4.1.2 - December 12, 2025
+- Adds support for API keys (requires Piwigo 16.1)
+- Improves rendering on iOS 26 and support for Larger Text.
+- Improves and adds translations
+- Improves error management
+
+## Version 4.1.1 - November 11, 2025
 - Fixes video player issues on iOS 26
 - Fixes some views not presented correctly on iPadOS 26
 - Fixes the colour of some titles and button contents on iOS 26
