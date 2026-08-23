@@ -1,3 +1,8 @@
+## Version 4.3.1 - August 22, 2026
+- Fixes memory leaks
+- Fixes a crash occurring rarely when preparing uploads
+- Fixes the rename file option of the Upload section in Settings which was not updated after a change
+
 ## Version 4.3 - August 1, 2026
 ### Improvements
 - Shows menu with Select option instead of disabling the whole menu
