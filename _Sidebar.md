@@ -2,7 +2,6 @@
 * [Jump to a Parent Album](https://github.com/Piwigo/Piwigo-Mobile/wiki/Parent-Albums)
 * [Select Photos & Videos](https://github.com/Piwigo/Piwigo-Mobile/wiki/Multiple-Selection)
 * [Upload Photos & Videos](https://github.com/Piwigo/Piwigo-Mobile/wiki/Upload-Photos-&-Videos)
-* [Upload in the Background](https://github.com/Piwigo/Piwigo-Mobile/wiki/Upload-in-the-Background)
 * [Manage Upload Requests](https://github.com/Piwigo/Piwigo-Mobile/wiki/Manage-Upload-Requests)
 * [Remove Photos from the Camera Roll](https://github.com/Piwigo/Piwigo-Mobile/wiki/Remove-Photos-from-the-Camera-Roll)
 * [Delete, Move, Rename Albums](https://github.com/Piwigo/Piwigo-Mobile/wiki/Delete,-Move,-Rename-Albums)
