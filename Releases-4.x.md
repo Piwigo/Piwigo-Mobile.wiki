@@ -1,3 +1,33 @@
+## Version 4.2 - May 1, 2026
+### New
+- improved translations
+- faster uploads and advanced upload options
+- continues uploads in the background after switching to another app
+- speeds up the presentation of albums stored on the device before upload
+- shares JSON data and logs in a file via AirDrop and groups logs by millisecond
+
+### Bug fixes
+- fixes incomplete tag lists
+- fixes wrong thumbnail corners sometimes shown in the upload queue
+- fixes the flickering of the progress ring during exchanges with the server 
+- fixes the HUD appearance in the absence of button
+- fixes situations where failed uploads could not be resumed
+- fixes upload button not presented to 'generic' Community users
+- fixes app not dismissing HUD before displaying error when deleting an album
+- fixed an issue that prevented the download queue button icon from reappearing after power-saving mode was disabled
+- fixes a crash occurring when a Community user edits parameters
+- fixes a crash occurring when a Community user tries to select the Piwigo album for auto-uploads for the first time
+- fixes rare instances where server data did not appear in Settings
+- fixes rare instances where the number of upload requests was not up to date
+- fixes a crash occurring rarely when retrieving or sharing photos
+- does not suggest to delete device assets when there is none to delete
+
+## Version 4.1.4 - March 25, 2026
+Fixes a crash occurring when:
+- finalising the edition of parameters
+- trying to edit an image description as Community user
+- trying to select the Piwigo album for auto-uploads for the first time
+
 ## Version 4.1.3 - December 20, 2025
 - Piwigo 16 compatibility:
     - Adds 3xLarge and 4xLarge derivatives
