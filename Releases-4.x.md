@@ -1,27 +1,27 @@
 ## Version 4.3 - August 1, 2026
 ### Improvements:
-• Shows menu with Select option instead of disabling the whole menu
-• Refresh album data once a day in the background
-• Suggests the "Delete after upload" option when photos/videos are shared from the Photos app
-• Improves scroll performance
-• Adds ability to upload PDF files stored in the clipboard
-• Speeds up the appearance of the logs
-• Adds data to logs and feedback mails
-• Shows Pigolabs instead of author names
+- Shows menu with Select option instead of disabling the whole menu
+- Refresh album data once a day in the background
+- Suggests the "Delete after upload" option when photos/videos are shared from the Photos app
+- Improves scroll performance
+- Adds ability to upload PDF files stored in the clipboard
+- Speeds up the appearance of the logs
+- Adds data to logs and feedback mails
+- Shows Pigolabs instead of author names
 
 ### Bug fixes:
-• Fixes created album not showing up
-• Fixes image thumbnails not immediately displayed after upload
-• Fixes upload manager not suggesting to delete uploaded photos when returning to the app
-• Fixes freshly uploaded images presented with placeholder instead of correct image
-• Fixes colour and starting value of upload progress bars
-• Fixes the non-disappearance of the Clipboard row in some situations
-• Fixes the non-application of the expiration date of the clipboard in some cases
-• Fixes Upload Queue button not deleting failed upload requests immediately
-• Fixes uploads not always resumed with the most appropriate foreground or background task
-• Fixes a situation where the video preparation did end without reporting an error
-• Fixes a bug preventing the conversion of some videos (e.g. slow-motion video)
-• Fixes crashes occurring when trying to upload a photo stored in the clipboard
+- Fixes created album not showing up
+- Fixes image thumbnails not immediately displayed after upload
+- Fixes upload manager not suggesting to delete uploaded photos when returning to the app
+- Fixes freshly uploaded images presented with placeholder instead of correct image
+- Fixes colour and starting value of upload progress bars
+- Fixes the non-disappearance of the Clipboard row in some situations
+- Fixes the non-application of the expiration date of the clipboard in some cases
+- Fixes Upload Queue button not deleting failed upload requests immediately
+- Fixes uploads not always resumed with the most appropriate foreground or background task
+- Fixes a situation where the video preparation did end without reporting an error
+- Fixes a bug preventing the conversion of some videos (e.g. slow-motion video)
+- Fixes crashes occurring when trying to upload a photo stored in the clipboard
 
 ## Version 4.2.4 - July 1, 2026
 - Fixes a bug allowing the presence of duplicate albums in cache
