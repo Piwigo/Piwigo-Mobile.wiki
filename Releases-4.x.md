@@ -1,5 +1,5 @@
 ## Version 4.3 - August 1, 2026
-### Improvements:
+### Improvements
 - Shows menu with Select option instead of disabling the whole menu
 - Refresh album data once a day in the background
 - Suggests the "Delete after upload" option when photos/videos are shared from the Photos app
@@ -9,7 +9,7 @@
 - Adds data to logs and feedback mails
 - Shows Pigolabs instead of author names
 
-### Bug fixes:
+### Bug fixes
 - Fixes created album not showing up
 - Fixes image thumbnails not immediately displayed after upload
 - Fixes upload manager not suggesting to delete uploaded photos when returning to the app
