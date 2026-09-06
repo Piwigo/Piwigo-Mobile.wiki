@@ -1,3 +1,37 @@
+## Version 4.4 - September, 2026
+###  New
+- Adds commands for sharing private albums with people who do not have an account (requires the Share Album plugin)
+- Adds commands for sharing the URLs of photos, videos and public albums
+- Adds options to select what to upload from a Live Photo
+- Presents share options, except for PDF, EPS and GIF files
+- Adds access to the new on-line Piwigo documentation
+
+### Improvements
+- Scales the Piwigo URL of the login page with the Larger Text accessibility setting
+- Prepares videos in awaited jobs so that background tasks never end mid-export
+- Displays only the album option in the root album
+- Speeds up the opening of the app and the display of albums
+- Moves video controls to the video timeline
+- Displays the number of pages contained by a PDF file
+- Displays the upload-queue button in the children of the root album
+- Suggests the "Rotate…" menu only when the rotateImage plugin is installed
+- Invites admin users to install the rotateImage and shareAlbum plugins in Settings
+- Better manages Community user's rights (better but not perfect due to a missing API)
+- Corrects the count of albums stored in cache (was considering all users of the server)
+- Improves translations
+
+### Bug fixes
+- Tone-maps HDR videos to SDR so that they are uploaded with correct colours
+- Fixes slow-motion videos uploaded with unknown creation date
+- Fixes app crashing when the original filename of a video is unknown
+- Fixes app copying a video file while exporting it, which may lead to a corrupted uploaded file
+- Fixes duplicate checkmarks, rebuilds the menu each time it is presented
+- Fixes app not checking if the auto-upload destination album is a child of a deleted album
+- Fixes the non-deletion of upload requests of photos uploaded to an album deleted from the web UI
+- Fixes the position of the buttons in landscape mode when showing the first photo
+- Fixes bugs leading to HUD not dismissed when swiping the share sheet away
+- Fixes the progress ring of share sheet not progressing smoothly
+
 ## Version 4.3.1 - August 22, 2026
 - Fixes memory leaks
 - Fixes a crash occurring rarely when preparing uploads
