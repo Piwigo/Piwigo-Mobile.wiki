@@ -1,4 +1,10 @@
-## Version 4.4 - September, 2026
+## Version 4.4.1 - September, 2026
+- Corrects the layout in Arabic and other right-to-left languages
+- Applies the plural rules of each language to photo, album and tag counts
+- Completes the Indonesian translation
+- Fixes bugs and improves the interface
+
+## Version 4.4 - September 7, 2026
 ###  New
 - Adds commands for sharing private albums with people who do not have an account (requires the Share Album plugin)
 - Adds commands for sharing the URLs of photos, videos and public albums
