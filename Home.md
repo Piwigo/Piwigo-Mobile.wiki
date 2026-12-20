@@ -1,9 +1,9 @@
 ![Piwigo.org](https://github.com/Piwigo/piwigodotorg/blob/master/images/piwigo.org.svg)
 # Welcome to the Piwigo Mobile wiki!
 
-Piwigo Mobile is a native iOS Application for [Piwigo](http://piwigo.org).
+Piwigo Mobile is a native iOS and iPadOS application for [Piwigo](http://piwigo.org).
 
-[Piwigo](http://piwigo.org) is a **free and opensource** web photo gallery, built by an active community of users and developers.
+[Piwigo](http://piwigo.org) is a **free and open source** web photo gallery built by an active community of users and developers which lets you build your own photo gallery on the web. It offers albums, tags, geolocation, extensive customization, uploads by visitors, privacy controls, a calendar and statistics.
 
 [![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2017%20Pro/01-small.webp)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2017%20Pro/01.webp)
 [![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2017%20Pro/02-small.webp)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2017%20Pro/02.webp)
@@ -13,29 +13,33 @@ Piwigo Mobile is a native iOS Application for [Piwigo](http://piwigo.org).
 [![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2017%20Pro/06-small.webp)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2017%20Pro/06.webp)
 [![](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2017%20Pro/07-small.webp)](https://raw.githubusercontent.com/Piwigo/Piwigo-Mobile/master/Assets/Images%20-%20Wiki/iPhone%2017%20Pro/07.webp)
 
-[Piwigo](http://piwigo.org) empowers you to create your own photo gallery on the web and includes many powerful features such as albums, tags, geolocation, many levels of customisation, upload by visitors, privacy, calendar or statistics.
+Piwigo offers free support at https://piwigo.org/forum, and we'd love to hear from you.
+
 ## Description
-[Piwigo Mobile](https://itunes.apple.com/fr/app/piwigo/id472225196?mt=8) for iPhone/iPad supplements the photo gallery software in the cloud [Piwigo.com](http://iwigo.com) and self-hosted Piwigo galleries (2.8 or higher):
+[Piwigo Mobile](https://itunes.apple.com/fr/app/piwigo/id472225196?mt=8) for iPhone and iPad brings your Piwigo photo gallery to your pocket: browse, organize, upload and share your photos, videos and PDF files wherever you are. Requires a Piwigo server, version 13.0 or later.
 
-- Browse your albums,
-- Create new albums,
-- [Delete, move and rename albums](https://github.com/Piwigo/Piwigo-Mobile/wiki/Delete,-Move,-Rename-Albums),
-- Search, edit, download and delete photos and videos,
-- Copy and move photos and videos between albums,
-- Add and remove photos and videos from your favorites,
-- Set a photo as album image,
+- Browse your albums
+- Create, [rename, move and delete albums](https://github.com/Piwigo/Piwigo-Mobile/wiki/Delete,-Move,-Rename-Albums)
+- Search, download and delete photos, videos and PDF files
+- Copy and move them between albums
+- View their metadata
+- Add or adjust the location of photos
+- Keep photo properties in sync with the metadata of their files
+- Add them to or remove them from your favorites
+- Choose a photo as an album's cover
 - Upload photos and videos:
-   - of modifiable size and quality,
-   - with description, author, tags, EXIF metadata,
-   - with or without GPS metadata,
-- Share albums, photos and videos.
+   - at the size and quality you choose
+   - with title, description, author, tags and EXIF metadata
+   - with or without GPS location
+- Upload PDF files with title, description, author and tags
+- Share albums, photos, videos and PDF files
 
-[Piwigo Mobile](https://itunes.apple.com/us/app/piwigo/id472225196?mt=8) is compatible with the following [extensions](https://piwigo.org/ext/):
+This app also works with the following Piwigo server [extensions](https://piwigo.org/ext/):
 
-- [Community](https://piwigo.org/ext/index.php?eid=303): allows users to create albums and add photos
-- [Rotate Image](https://piwigo.org/ext/index.php?eid=578): enables the rotation of uploaded images
-- [Share Album](https://piwigo.org/ext/extension_view.php?eid=865): allows to share private albums with people who do not have an account
-- [Two Factor Authentication](https://piwigo.org/ext/index.php?eid=1052): adds two-factor authentication (2FA) for enhancing Piwigo security
+- [Community](https://piwigo.org/ext/index.php?eid=303): lets users create albums and add photos
+- [Rotate Image](https://piwigo.org/ext/index.php?eid=578): lets you rotate images
+- [Share Album](https://piwigo.org/ext/extension_view.php?eid=865): lets you share private albums with people who don't have an account
+- [Two Factor Authentication](https://piwigo.org/ext/index.php?eid=1052): adds two-factor authentication (2FA)
 - [VideoJS](http://piwigo.org/ext/index.php?eid=610): adds video support
 
 ## Videos 
