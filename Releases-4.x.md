@@ -1,4 +1,60 @@
-## Version 4.4.1 - September, 2026
+## Version 4.5.1 - 2026
+- Info button of the image viewer: the panel now gathers the map, the metadata of the file and the properties stored by Piwigo. Select "File" or "Piwigo" to switch between them, and tap "Sync" to compare both and update the properties of the photo.
+- On iPad, drag the grabber of this panel to change its height. The panel was also improved on foldable iPhones.
+- Emojis are now supported in titles, descriptions, tags and file names when the server runs Piwigo 17 or later.
+
+### Bug fixes
+
+#### Albums and photos
+- Fixes albums presented with missing photos when some of them were already in cache
+- Fixes albums losing photos when the server returns fewer photos per page than requested
+- Fixes photos remaining in albums when several accounts are used on the same server
+- Keeps the tags and descriptions of photos when albums are refreshed
+
+#### Editing
+- Fixes error 403 returned by the server after replacing the file of a photo, e.g. when adding or adjusting its location
+
+#### Login
+- Fixes login with passwords containing emojis
+- Stops saving incomplete server addresses, e.g. "https://https"
+
+#### Community users
+- Offers the same commands as the web interface
+- Disables the editing and deletion of photos uploaded by other users
+- Fixes the user ID being forgotten at login
+
+#### Interface
+- Keeps the buttons visible when the metadata panel is presented on unfolded iPhones
+- Removes the "%@" displayed in some messages in Arabic and eleven other languages
+
+## Version 4.5 - December 20, 2026
+- Presents the photos on a map, grouped by place 
+- Loads images metadata in the background when the device is charging and connected (to complete the map)
+- Presents the metadata of photos, videos and PDF files, also from other apps with the new Metadata action
+- Adds or adjusts the location of photos, one by one or several at once
+- Syncs the title, author, date, description and tags of photos with the metadata of their files
+- Requires Piwigo 13 or later
+- Fixes bugs and improves the interface
+
+## Version 4.4.3 - November 24, 2026
+- Adapts the layout to resizable windows and foldable iPhones
+- Adjusts tables and headers to screens with rounded corners
+- Corrects the width of albums and the size of photo thumbnails
+- Presents the Piwigo logo when sharing a link to an album
+- Corrects the tags of photos and speeds up their import
+- Fixes bugs and improves the interface
+
+## Version 4.4.2 - September 27, 2026
+- Adds Czech, Portuguese and Ukrainian translations
+- Retries the transfers interrupted by a server error or an invalid response
+- Fixes the migration of data stored by version 3.2 and earlier
+- Corrects the number of photos presented in album footers
+- Invites to update Piwigo servers older than version 16
+- Hides the trash button when there are no JSON files to delete in logs
+- Explains that logs cover the last 24 hours and localizes None
+- Fixes crashes and improves the interface
+
+## Version 4.4.1 - September 20, 2026
 - Corrects the layout in Arabic and other right-to-left languages
 - Applies the plural rules of each language to photo, album and tag counts
 - Completes the Indonesian translation
